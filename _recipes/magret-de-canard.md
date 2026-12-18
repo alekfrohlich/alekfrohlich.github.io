@@ -1,8 +1,8 @@
 ---
 title: Magret de canard
-published: false
+published: true
 section: meat-poultry
-photo:
+photo: magret_de_canard.jpeg
 next_time:
 ---
 

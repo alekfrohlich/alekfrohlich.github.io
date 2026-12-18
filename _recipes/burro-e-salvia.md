@@ -1,7 +1,7 @@
 ---
-title: Salvia e burro
+title: Burro e salvia
 published: true
-photo: salvia_e_burro.jpg
+photo: burro_e_salvia.jpg
 next_time:
 ---
 
